@@ -1,0 +1,280 @@
+{
+  "ledgers": [
+    {
+      "name": "Cash",
+      "opening": 8176
+    },
+    {
+      "name": "ICICI Bank A/c",
+      "opening": 155944.3
+    },
+    {
+      "name": "AU Small Finance Bank",
+      "opening": 112118.2
+    },
+    {
+      "name": "Sales Account",
+      "opening": 0
+    },
+    {
+      "name": "Purchase Account",
+      "opening": 0
+    },
+    {
+      "name": "Office Rent",
+      "opening": 0
+    },
+    {
+      "name": "Salary",
+      "opening": 0
+    },
+    {
+      "name": "Donation Received - Scholarship Fund",
+      "opening": -55000
+    },
+    {
+      "name": "Capital Account",
+      "opening": -221238.5
+    }
+  ],
+  "vouchers": [
+    {
+      "type": "Receipt",
+      "no": 1,
+      "date": "2026-04-03",
+      "lines": [
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 25000,
+          "credit": 0
+        },
+        {
+          "ledger": "Sales Account",
+          "debit": 0,
+          "credit": 25000
+        }
+      ]
+    },
+    {
+      "type": "Receipt",
+      "no": 2,
+      "date": "2026-04-09",
+      "lines": [
+        {
+          "ledger": "Cash",
+          "debit": 4200,
+          "credit": 0
+        },
+        {
+          "ledger": "Sales Account",
+          "debit": 0,
+          "credit": 4200
+        }
+      ]
+    },
+    {
+      "type": "Payment",
+      "no": 1,
+      "date": "2026-04-10",
+      "lines": [
+        {
+          "ledger": "Office Rent",
+          "debit": 15000,
+          "credit": 0
+        },
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 0,
+          "credit": 15000
+        }
+      ]
+    },
+    {
+      "type": "Payment",
+      "no": 2,
+      "date": "2026-04-15",
+      "lines": [
+        {
+          "ledger": "Purchase Account",
+          "debit": 8650.5,
+          "credit": 0
+        },
+        {
+          "ledger": "AU Small Finance Bank",
+          "debit": 0,
+          "credit": 8650.5
+        }
+      ]
+    },
+    {
+      "type": "Contra",
+      "no": 1,
+      "date": "2026-04-18",
+      "lines": [
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 20000,
+          "credit": 0
+        },
+        {
+          "ledger": "AU Small Finance Bank",
+          "debit": 0,
+          "credit": 20000
+        }
+      ]
+    },
+    {
+      "type": "Receipt",
+      "no": 3,
+      "date": "2026-04-22",
+      "lines": [
+        {
+          "ledger": "AU Small Finance Bank",
+          "debit": 12500,
+          "credit": 0
+        },
+        {
+          "ledger": "Donation Received - Scholarship Fund",
+          "debit": 0,
+          "credit": 12500
+        }
+      ]
+    },
+    {
+      "type": "Payment",
+      "no": 3,
+      "date": "2026-04-30",
+      "lines": [
+        {
+          "ledger": "Salary",
+          "debit": 32000,
+          "credit": 0
+        },
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 0,
+          "credit": 32000
+        }
+      ]
+    },
+    {
+      "type": "Journal",
+      "no": 1,
+      "date": "2026-04-30",
+      "lines": [
+        {
+          "ledger": "Purchase Account",
+          "debit": 1200,
+          "credit": 0
+        },
+        {
+          "ledger": "Office Rent",
+          "debit": 0,
+          "credit": 1200
+        }
+      ]
+    },
+    {
+      "type": "Contra",
+      "no": 2,
+      "date": "2026-05-02",
+      "lines": [
+        {
+          "ledger": "Cash",
+          "debit": 5000,
+          "credit": 0
+        },
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 0,
+          "credit": 5000
+        }
+      ]
+    },
+    {
+      "type": "Receipt",
+      "no": 4,
+      "date": "2026-05-06",
+      "lines": [
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 18750.75,
+          "credit": 0
+        },
+        {
+          "ledger": "Sales Account",
+          "debit": 0,
+          "credit": 18750.75
+        }
+      ]
+    },
+    {
+      "type": "Payment",
+      "no": 4,
+      "date": "2026-05-12",
+      "lines": [
+        {
+          "ledger": "Purchase Account",
+          "debit": 6400,
+          "credit": 0
+        },
+        {
+          "ledger": "Cash",
+          "debit": 0,
+          "credit": 6400
+        }
+      ]
+    },
+    {
+      "type": "Contra",
+      "no": 3,
+      "date": "2026-05-20",
+      "lines": [
+        {
+          "ledger": "AU Small Finance Bank",
+          "debit": 9000,
+          "credit": 0
+        },
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 0,
+          "credit": 9000
+        }
+      ]
+    },
+    {
+      "type": "Receipt",
+      "no": 5,
+      "date": "2026-05-25",
+      "lines": [
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 50000,
+          "credit": 0
+        },
+        {
+          "ledger": "Donation Received - Scholarship Fund",
+          "debit": 0,
+          "credit": 50000
+        }
+      ]
+    },
+    {
+      "type": "Payment",
+      "no": 5,
+      "date": "2026-05-31",
+      "lines": [
+        {
+          "ledger": "Salary",
+          "debit": 32000,
+          "credit": 0
+        },
+        {
+          "ledger": "ICICI Bank A/c",
+          "debit": 0,
+          "credit": 32000
+        }
+      ]
+    }
+  ]
+}
