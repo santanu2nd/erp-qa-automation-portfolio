@@ -1,0 +1,21 @@
+{
+  "name": "erp-qa-automation-portfolio",
+  "version": "1.0.0",
+  "description": "QA automation portfolio: Playwright UI, API and data-migration tests for a mini-ERP bank reconciliation app",
+  "private": true,
+  "scripts": {
+    "start": "node demo-app/server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --project=ui",
+    "test:api": "playwright test --project=api",
+    "test:data": "playwright test --project=data",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "@types/sql.js": "^1.4.9",
+    "sql.js": "^1.12.0",
+    "typescript": "^5.7.0"
+  }
+}
