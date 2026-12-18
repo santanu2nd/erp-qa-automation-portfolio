@@ -1,0 +1,29 @@
+voucher_type,voucher_no,date,ledger,debit,credit
+Receipt,1,2026-04-03,"ICICI Bank A/c",25000.00,0.00
+Receipt,1,2026-04-03,"Sales Account",0.00,25000.00
+Receipt,2,2026-04-09,"Cash",4200.00,0.00
+Receipt,2,2026-04-09,"Sales Account",0.00,4200.00
+Payment,1,2026-04-10,"Office Rent",15000.00,0.00
+Payment,1,2026-04-10,"ICICI Bank A/c",0.00,15000.00
+Payment,2,2026-04-15,"Purchase Account",8650.50,0.00
+Payment,2,2026-04-15,"AU Small Finance Bank",0.00,8650.50
+Contra,1,2026-04-18,"ICICI Bank A/c",20000.00,0.00
+Contra,1,2026-04-18,"AU Small Finance Bank",0.00,20000.00
+Receipt,3,2026-04-22,"AU Small Finance Bank",12500.00,0.00
+Receipt,3,2026-04-22,"Donation Received - Scholarship Fund",0.00,12500.00
+Payment,3,2026-04-30,"Salary",32000.00,0.00
+Payment,3,2026-04-30,"ICICI Bank A/c",0.00,32000.00
+Journal,1,2026-04-30,"Purchase Account",1200.00,0.00
+Journal,1,2026-04-30,"Office Rent",0.00,1200.00
+Contra,2,2026-05-02,"Cash",5000.00,0.00
+Contra,2,2026-05-02,"ICICI Bank A/c",0.00,5000.00
+Receipt,4,2026-05-06,"ICICI Bank A/c",18750.75,0.00
+Receipt,4,2026-05-06,"Sales Account",0.00,18750.75
+Payment,4,2026-05-12,"Purchase Account",6400.00,0.00
+Payment,4,2026-05-12,"Cash",0.00,6400.00
+Contra,3,2026-05-20,"AU Small Finance Bank",9000.00,0.00
+Contra,3,2026-05-20,"ICICI Bank A/c",0.00,9000.00
+Receipt,5,2026-05-25,"ICICI Bank A/c",50000.00,0.00
+Receipt,5,2026-05-25,"Donation Received - Scholarship Fund",0.00,50000.00
+Payment,5,2026-05-31,"Salary",32000.00,0.00
+Payment,5,2026-05-31,"ICICI Bank A/c",0.00,32000.00
